@@ -2,7 +2,7 @@ from typing import ClassVar
 from pydantic_settings import BaseSettings, SettingsConfigDict
 from pydantic import Field
 import os
-from config.logging_config import logger
+from .logging_config import logger
 from typing import List
 
 # base pydantic settings class

@@ -2,7 +2,7 @@ import jwt
 from jwt import PyJWKClient
 from fastapi import Depends, HTTPException, status
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
-from config.settings import settings
+from ...config.settings import settings
 
 bearer = HTTPBearer()
 
